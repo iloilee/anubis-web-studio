@@ -82,6 +82,20 @@ test('route parser correctly resolves gallery, detail, demo, and demo-frame path
     view: 'demo-frame',
     slug: 'law-firm',
   });
+
+  // Subpath GitHub Pages deployment (e.g. https://user.github.io/anubis-web-studio/)
+  const ghBase = '/anubis-web-studio/';
+  assert.equal(buildDetailPath('bakery', ghBase), '/anubis-web-studio/templates/bakery');
+  assert.equal(buildDemoFramePath('restaurant', ghBase), '/anubis-web-studio/demo-frame/restaurant');
+  assert.deepEqual(parseRoute('/anubis-web-studio/', ghBase), { view: 'gallery' });
+  assert.deepEqual(parseRoute('/anubis-web-studio/templates/bakery', ghBase), {
+    view: 'detail',
+    slug: 'bakery',
+  });
+  assert.deepEqual(parseRoute('/anubis-web-studio/demo-frame/restaurant', ghBase), {
+    view: 'demo-frame',
+    slug: 'restaurant',
+  });
 });
 
 test('consultation form validation rejects empty/invalid inputs and accepts valid data', () => {

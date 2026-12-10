@@ -61,8 +61,8 @@ export function GalleryHero({
               <ResilientImage
                 mediaKey="studio"
                 loading="eager"
-                alt="Không gian thiết kế website chuyên nghiệp Anubis Studio"
-                fallbackTitle="Anubis Studio Showcase"
+                alt="Không gian thiết kế website chuyên nghiệp Anubis Web Studio"
+                fallbackTitle="Anubis Web Studio"
                 className="w-full h-full object-cover"
               />
             </div>

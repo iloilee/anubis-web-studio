@@ -109,9 +109,9 @@ export function GalleryFooter({
       <footer className="bg-white border-t border-slate-200 py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 text-sm text-slate-600">
           <div>
-            <p className="font-display text-base font-bold text-slate-950">Anubis Studio</p>
+            <p className="font-display text-base font-bold text-slate-950">Anubis Web Studio</p>
             <p className="text-xs text-slate-500 mt-1">
-              Thư viện 45 mẫu thiết kế website chuyên biệt cho 15 ngành nghề kinh doanh.
+              Thiết kế Website Đa Ngành Nghề · Thư viện 45 mẫu cho 15 lĩnh vực kinh doanh.
             </p>
           </div>
 
@@ -140,7 +140,7 @@ export function GalleryFooter({
           </div>
 
           <p className="text-xs text-slate-500">
-            © 2026 Anubis Studio. Dữ liệu thư viện mẫu cấu hình tĩnh, sẵn sàng kết nối CRM/Backend.
+            © 2026 Anubis Web Studio. Dữ liệu thư viện mẫu cấu hình tĩnh, sẵn sàng kết nối CRM/Backend.
           </p>
         </div>
       </footer>
