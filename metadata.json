@@ -1,0 +1,6 @@
+{
+  "name": "Vela Studio — Website Template Gallery",
+  "description": "Thư viện 45 mẫu thiết kế website chuyên biệt cho 15 ngành nghề kinh doanh với bản Demo tương tác đa thiết bị và tư vấn thiết kế theo yêu cầu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
